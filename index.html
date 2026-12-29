@@ -9,6 +9,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>Kreatixly | Apps aus Baden-Württemberg</title>
 <style>
+@font-face { font-family:Jakarta; font-weight:700; font-display:swap; src:url(klassenarbeit/fonts/PlusJakartaSans-Bold.woff2) format("woff2"); }
+@font-face { font-family:Vietnam; font-weight:400; font-display:swap; src:url(klassenarbeit/fonts/BeVietnamPro-Regular.woff2) format("woff2"); }
 :root {
   --cyan:#32d7ff; --purple:#9d32ff; --pink:#f032b5; --orange:#ff8a32;
   --text:#f9fafb; --muted:#9ca3af; --dim:#6b7280;
@@ -77,6 +79,34 @@ h1 { font-size:2.5rem; letter-spacing:-.02em; margin-bottom:12px; line-height:1.
   box-shadow:none; cursor:default; }
 .cta--soon:hover { transform:none; box-shadow:none; }
 
+.cta--line { background:none; border:1px solid rgba(255,255,255,.28); box-shadow:none; }
+.cta--line:hover { background:rgba(255,255,255,.06); box-shadow:none; }
+
+/* LernSnap-Teaser: Motiv der Seite klassenarbeit/, bewusst kein Screenshot */
+.teaser-col { flex:0 1 480px; min-width:0; }
+.teaser { display:flex; align-items:flex-start; justify-content:center; height:340px; padding:34px 20px 0;
+  overflow:hidden; border-radius:26px; background:#0050d4; text-decoration:none; color:#203044;
+  font:14px/1.45 Vietnam,system-ui,sans-serif; text-align:left; }
+.teaser b { display:block; font-family:Jakarta,system-ui,sans-serif; font-weight:700; color:#13233f; }
+.t-page { flex:0 1 215px; min-width:0; padding:18px 38px 30px 18px; background:#fffdf5; transform:rotate(-4deg);
+  font:14px/1.6 Georgia,"Times New Roman",serif; box-shadow:0 14px 30px rgba(0,34,97,.35); }
+.t-page b { font:700 18px/1.3 Georgia,"Times New Roman",serif; margin-bottom:6px; }
+.t-page mark { background:#ffd45c; color:inherit; border-radius:3px; }
+.t-phone { flex:0 0 226px; height:360px; margin-left:-26px; padding:24px 14px; background:#f4f6ff; transform:rotate(3deg);
+  border:7px solid #0c1424; border-radius:32px; box-shadow:0 16px 36px rgba(0,23,68,.5); }
+.t-phone > b { font-size:16px; line-height:1.3; margin:14px 0 12px; }
+.t-steps { display:flex; gap:4px; }
+.t-steps i { flex:1; height:5px; border-radius:9px; background:#c9deff; }
+.t-steps i:first-child { background:#0050d4; }
+.t-opt { display:flex; align-items:center; gap:10px; padding:8px 10px; margin-bottom:7px; background:#fff;
+  border:1.5px solid #d5e0f5; border-radius:14px; }
+.t-opt em { width:26px; height:26px; border-radius:50%; display:grid; place-items:center; background:#eaf1ff; color:#0050d4;
+  font:700 13px/1 Jakarta,system-ui,sans-serif; }
+.t-ok { background:#b3f0d4; border-color:#006947; }
+.t-ok em { background:#006947; color:#fff; }
+.ways { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+.ways .cta { flex:1 1 auto; justify-content:center; white-space:nowrap; }
+
 /* Screenshot-Karussell im Geraeterahmen. Alle Bilder sind 468x804,
    deshalb braucht der Rahmen keine feste Hoehe. */
 .gallery { position:relative; width:200px; flex-shrink:0; }
@@ -104,6 +134,7 @@ footer { text-align:center; padding:56px 0 40px; border-top:1px solid var(--line
 footer nav { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-bottom:16px; }
 footer a { color:var(--text); text-decoration:none; font-size:.9rem; opacity:.6; }
 footer a:hover { opacity:1; color:var(--cyan); }
+:focus-visible { outline:3px solid var(--cyan); outline-offset:3px; }
 footer p { font-size:.8rem; color:#4b5563; }
 
 @media (max-width:860px) {
@@ -114,6 +145,15 @@ footer p { font-size:.8rem; color:#4b5563; }
   .app-icon { margin-left:auto; margin-right:auto; }
   .chips { justify-content:center; }
   .rail { justify-content:flex-start; }
+  .teaser-col { flex:none; width:100%; max-width:480px; }
+}
+@media (max-width:500px) {
+  .teaser { padding:34px 12px 0; }
+  .t-page { flex:0 0 190px; padding:14px 50px 22px 14px; font-size:13px; line-height:1.5; }
+  .t-page b { font-size:16px; margin-right:-20px; }
+  .t-phone { flex:0 1 198px; margin-left:-44px; padding:20px 11px; }
+  .t-opt { font-size:13px; gap:7px; padding:7px; white-space:nowrap; }
+  .t-opt em { flex:none; width:24px; height:24px; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
@@ -152,19 +192,27 @@ footer p { font-size:.8rem; color:#4b5563; }
       <div class="chips">
         <span><b>Foto</b> statt Abtippen</span>
         <span><b>Kein Konto</b> nötig</span>
-        <span>Daten bleiben <b>auf dem Gerät</b></span>
-        <span>Für <b>jede Klassenstufe</b></span>
+        <span>Lernsets bleiben <b>auf dem Gerät</b></span>
+        <span>Passt sich <b>deiner Klasse</b> an</span>
       </div>
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.kreatixly.lernsnap">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 2.5v19c0 .6.6 1 1.1.7l13.4-9.5c.5-.3.5-1 0-1.4L4.1 1.8C3.6 1.5 3 1.9 3 2.5z"/></svg>
-        Im Play Store laden
-      </a>
     </div>
-    <div class="gallery">
-      <div class="shot">
-        <img src="./apps/LernSnap/shot_1.webp" width="468" height="946" alt="Abfotografierte Buchseite wird in LernSnap eingelesen" loading="lazy">
-        <img src="./apps/LernSnap/shot_2.webp" width="468" height="946" alt="Generierte Übungsfrage zur Fotosynthese mit markierter richtiger Antwort" loading="lazy">
-        <img src="./apps/LernSnap/shot_3.webp" width="468" height="946" alt="Ergebnis einer Übung: 100 Prozent, 3 von 3 richtig" loading="lazy">
+    <div class="teaser-col">
+      <a class="teaser" href="klassenarbeit/" aria-label="Beispielübung zur Klassenarbeit ausprobieren">
+        <span class="t-page"><b>Die Pflanzenzelle</b>Jede Pflanzenzelle ist von einer Zellwand umgeben. <mark>Die Zellwand besteht aus Zellulose und gibt der Zelle Halt.</mark></span>
+        <span class="t-phone">
+          <span class="t-steps"><i></i><i></i><i></i></span>
+          <b>Was gibt der Pflanzenzelle ihre feste Form?</b>
+          <span class="t-opt"><em>A</em>Der Zellkern</span>
+          <span class="t-opt"><em>B</em>Das Zellplasma</span>
+          <span class="t-opt t-ok"><em>C</em>Die Zellwand</span>
+        </span>
+      </a>
+      <div class="ways">
+        <a class="cta" href="klassenarbeit/">Beispiel ausprobieren</a>
+        <a class="cta cta--line" href="https://play.google.com/store/apps/details?id=com.kreatixly.lernsnap&amp;referrer=utm_source%3Dwebsite%26utm_campaign%3Dstart">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 2.5v19c0 .6.6 1 1.1.7l13.4-9.5c.5-.3.5-1 0-1.4L4.1 1.8C3.6 1.5 3 1.9 3 2.5z"/></svg>
+          Im Play Store laden
+        </a>
       </div>
     </div>
   </section>
