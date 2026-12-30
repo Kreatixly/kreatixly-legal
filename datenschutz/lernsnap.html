@@ -179,7 +179,7 @@
 <div id="de" class="section visible">
     <div class="container">
         <h1>Datenschutzerklärung</h1>
-        <p class="subtitle">LernSnap – Version 2.1 &nbsp;|&nbsp; Stand: September 2026 &nbsp;|&nbsp; <a href="#de-historie">Was sich geändert hat</a></p>
+        <p class="subtitle">LernSnap – Version 2.2 &nbsp;|&nbsp; Stand: Dezember 2026 &nbsp;|&nbsp; <a href="#de-historie">Was sich geändert hat</a></p>
 
         <h2>1. Verantwortlicher</h2>
         <p>
@@ -243,7 +243,10 @@
 
         <h3>3.5 Anonyme Nutzungsereignisse</h3>
         <p>
-            Um zu erkennen, welche Funktionen genutzt werden und wo die App klemmt, meldet LernSnap nach bestimmten Aktionen ein Ereignis an unseren Cloudflare Worker – etwa beim Start eines Scans, beim Abschluss einer Übung oder beim Erstellen eines Lernplans. Übertragen werden ausschließlich die Art des Ereignisses und wenige eingegrenzte Merkmale: Schulfach, Übungstyp, angestrebte Note, Anzahl der Fragen, erreichte Punktzahl in Prozent sowie Dauer- und Anzahlwerte. Beim KI-Coach kommen technische Messwerte hinzu (Geräteklasse, Antwortdauer, Speicherverbrauch, Downloadstatus), bei der Vokabelaussprache die Sprache, die Anzahl der Wiedergaben und – falls keine Stimme verfügbar war – der Grund dafür (siehe 3.8).
+            Um zu erkennen, welche Funktionen genutzt werden und wo die App klemmt, meldet LernSnap nach bestimmten Aktionen ein Ereignis an unseren Cloudflare Worker – etwa beim Start eines Scans, beim Abschluss einer Übung oder beim Erstellen eines Lernplans. Übertragen werden ausschließlich die Art des Ereignisses und wenige eingegrenzte Merkmale: Schulfach, Übungstyp, angestrebte Note, Anzahl der Fragen, erreichte Punktzahl in Prozent, Modus und Ablauf (zum Beispiel erfolgreich, abgebrochen oder die Art eines Fehlers), bei einem Kauf das Produkt und ob ein Gutschein eingelöst wurde, sowie Dauer- und Anzahlwerte. Hinzu kommen Build-Typ und App-Version. Beim KI-Coach kommen technische Messwerte hinzu (Geräteklasse, Antwortdauer, Speicherverbrauch, Downloadstatus), bei der Vokabelaussprache die Sprache, die Anzahl der Wiedergaben und – falls keine Stimme verfügbar war – der Grund dafür (siehe 3.8).
+        </p>
+        <p>
+            Zwei Ereignisse meldet die App je Installation höchstens einmal: die erste abgeschlossene Übung und eine abgeschlossene Übung 7 bis 13 Tage nach der Installation. So erkennen wir, ob LernSnap auch nach einer Woche noch genutzt wird. Ob eines der beiden Ereignisse fällig ist, prüft die App auf Ihrem Gerät; das Installationsdatum wird nicht übertragen.
         </p>
         <p>
             <strong>Nicht übertragen werden Inhalte:</strong> keine Fotos, keine erkannten Texte, keine Aufgaben, keine Fragen oder Antworten des Coaches und keine Freitexte. Die Kennung aus 3.2 dient beim Empfang nur als Zähler-Schlüssel gegen Überlastung und wird nicht in die Auswertungsdaten geschrieben. In der Auswertung liegen daher unverknüpfte Einzelereignisse; ein Nutzungsprofil eines Geräts lässt sich daraus nicht bilden.
@@ -406,6 +409,11 @@
         </p>
 
         <h2 id="de-historie">11. Änderungshistorie</h2>
+        <p><strong>Version 2.2 – Dezember 2026</strong></p>
+        <ul>
+            <li>Abschnitt 3.5 ergänzt um zwei einmalige Ereignisse: die erste abgeschlossene Übung und eine abgeschlossene Übung 7 bis 13 Tage nach der Installation.</li>
+            <li>Abschnitt 3.5 vervollständigt: Build-Typ, App-Version, Modus und Ablauf sowie bei einem Kauf Produkt und Gutschein werden jetzt ausdrücklich genannt. Die App hat diese Merkmale schon vorher übertragen.</li>
+        </ul>
         <p><strong>Version 2.1 – September 2026</strong></p>
         <ul>
             <li>Abschnitt 3.8 neu: Aussprache von Vokabeln über Offline-Stimmen der Sprachausgabe Ihres Geräts.</li>
@@ -427,7 +435,7 @@
 <div id="en" class="section">
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">LernSnap – Version 2.1 &nbsp;|&nbsp; Last updated: September 2026 &nbsp;|&nbsp; <a href="#en-history">What changed</a></p>
+        <p class="subtitle">LernSnap – Version 2.2 &nbsp;|&nbsp; Last updated: December 2026 &nbsp;|&nbsp; <a href="#en-history">What changed</a></p>
 
         <h2>1. Controller</h2>
         <p>
@@ -491,7 +499,10 @@
 
         <h3>3.5 Anonymous Usage Events</h3>
         <p>
-            To understand which features are used and where the app struggles, LernSnap reports an event to our Cloudflare Worker after certain actions – for example when a scan starts, an exercise is completed, or a study plan is created. Only the type of event and a few bounded attributes are transmitted: school subject, exercise type, target grade, number of questions, score in percent, and duration or count values. For the AI coach, technical measurements are added (device class, response time, memory usage, download status); for vocabulary pronunciation, the language, the number of playbacks and – if no voice was available – the reason (see 3.8).
+            To understand which features are used and where the app struggles, LernSnap reports an event to our Cloudflare Worker after certain actions – for example when a scan starts, an exercise is completed, or a study plan is created. Only the type of event and a few bounded attributes are transmitted: school subject, exercise type, target grade, number of questions, score in percent, mode and outcome (for example successful, cancelled, or the type of error), for a purchase the product and whether a promo code was redeemed, and duration or count values. The build type and app version are also included. For the AI coach, technical measurements are added (device class, response time, memory usage, download status); for vocabulary pronunciation, the language, the number of playbacks and – if no voice was available – the reason (see 3.8).
+        </p>
+        <p>
+            Two events are sent at most once per installation: the first completed exercise, and an exercise completed 7 to 13 days after installation. They show us whether LernSnap is still used after a week. The app checks on your device whether either event is due; the installation date is not transmitted.
         </p>
         <p>
             <strong>No content is transmitted:</strong> no photos, no recognised text, no exercises, no questions or answers from the coach, and no free text. On receipt, the identifier from 3.2 serves only as a counter key against overload and is not written into the analytics data. The analytics store therefore holds unlinked individual events; a usage profile of a device cannot be derived from them.
@@ -656,6 +667,11 @@
         </p>
 
         <h2 id="en-history">11. Change History</h2>
+        <p><strong>Version 2.2 – December 2026</strong></p>
+        <ul>
+            <li>Section 3.5 extended with two one-time events: the first completed exercise, and an exercise completed 7 to 13 days after installation.</li>
+            <li>Section 3.5 completed: build type, app version, mode and outcome, and for a purchase the product and promo code are now named explicitly. The app already transmitted these attributes before.</li>
+        </ul>
         <p><strong>Version 2.1 – September 2026</strong></p>
         <ul>
             <li>New section 3.8: vocabulary pronunciation using offline voices of your device's text-to-speech engine.</li>
